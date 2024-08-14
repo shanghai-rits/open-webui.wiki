@@ -98,7 +98,7 @@ RAG_TOP_K=5
 ```
 > Note: if you are using ollama externaly on your pc, you should consider using `OLLAMA_BASE_URL='http://host.docker.internal:11434'` in case of any problems.
 
-3. Run docker
+## 3. Run docker
 Use the following command:
 ```
 docker compose -f compose-dev.yaml up --watch
